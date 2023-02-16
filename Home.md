@@ -1,0 +1,2 @@
+Welcome to the Tacet_Audio_Decomposition wiki!
+This project has been abandoned as the majority of the other team members graduated during the COVID-19 lock downs making it unable to continue. May personally continue this project at a later date.
